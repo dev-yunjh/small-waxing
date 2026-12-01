@@ -1,7 +1,5 @@
 # Small Waxing
 
-[실제 홈페이지 바로가기](https://smallwaxing.com)
-
 ![Small Waxing 홈페이지 메인 화면](docs/main.png)
 
 스몰왁싱 매장의 서비스와 가격을 소개하고, 예약 채널과 고객 커뮤니티를 제공하는 웹사이트입니다.
